@@ -1,0 +1,14 @@
+{
+  "name": "robot-bake-bread",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A tiny, flour-dusted kitchen robot proudly holds a hilariously lopsided sourdough loaf bigger than its head \u2014 chef hat slipping, one arm straining, the other giving a triumphant thumbs-up.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
